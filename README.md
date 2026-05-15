@@ -1,2 +1,7 @@
-# demo-bennardi-propiedades
-Demo web para Bennardi Propiedades — diseñada por eterlab.
+# Bennardi Propiedades
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
